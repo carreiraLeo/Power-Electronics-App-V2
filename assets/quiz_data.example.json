@@ -1,0 +1,9 @@
+[
+{
+"id": 1,
+"categoria": "Nome da Categoria",
+"pergunta": "Pergunta Exemplo",
+"alternativas": ["Opcao 1", "Opcao 2", "Opcao 3", "Opcao 4", "Opcao 5"],
+"respostaCorreta": "Opcao 2"
+}
+]
